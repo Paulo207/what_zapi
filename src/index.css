@@ -1,0 +1,45 @@
+:root {
+  --primary-green: #00cba0;
+  --primary-orange: #fbad17;
+  --secondary-bg: #ffffff;
+  --main-bg: #f8f9fa;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --sidebar-width: 260px;
+  --border-color: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--main-bg);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  /* App-like feel */
+}
+
+#root {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 600;
+}
