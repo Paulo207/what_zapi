@@ -9,8 +9,10 @@ import { randomBytes } from 'crypto';
 import { OAuth2Client } from 'google-auth-library';
 import jwt from 'jsonwebtoken';
 
-const CLIENT_ID = '996289642281-2hout4r9gpespforrnp31ulb0kl8udh4.apps.googleusercontent.com';
-const JWT_SECRET = 'your_jwt_super_secret_key'; // In prod, use ENV variable
+import 'dotenv/config';
+
+const CLIENT_ID = process.env.GOOGLE_CLIENT_ID || '996289642281-2hout4r9gpespforrnp31ulb0kl8udh4.apps.googleusercontent.com';
+const JWT_SECRET = process.env.JWT_SECRET || 'your_jwt_super_secret_key'; // In prod, use ENV variable
 const client = new OAuth2Client(CLIENT_ID);
 
 

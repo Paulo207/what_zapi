@@ -13,7 +13,8 @@ const Login = () => {
             const { credential } = credentialResponse;
 
             // Send to backend for verification and session creation
-            const response = await fetch('http://localhost:3001/auth/google', {
+            const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+            const response = await fetch(`${apiUrl}/auth/google`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -38,15 +39,15 @@ const Login = () => {
     };
 
     const handleError = () => {
-        console.error("Google Login Failed. Check if the origin (http://localhost:3000) is added to the Google Cloud Console Authorized JavaScript Origins.");
-        alert("Falha no login com Google. Verifique se a origem http://localhost:3000 está autorizada no console do Google ou tente limpar os cookies.");
+        console.error("Google Login Failed. Check if the origin is added to the Google Cloud Console Authorized JavaScript Origins.");
+        alert("Falha no login com Google. Verifique se a origem (domínio) está autorizada no console do Google ou tente limpar os cookies.");
     };
 
     return (
         <div className="login-container">
             <div className="login-card">
                 <div className="login-logo">
-                    <h1>Z-API</h1>
+                    <h1>What-Zapi</h1>
                     <span className="beta-tag">Beta</span>
                 </div>
                 <h2>Bem-vindo de volta!</h2>

@@ -17,7 +17,7 @@ const Sidebar = ({ onOpenBetaSettings }) => {
     return (
         <div className="sidebar">
             <div className="sidebar-header">
-                <h1 className="logo"><span className="logo-z">Z</span>-api</h1>
+                <h1 className="logo"><span className="logo-z">What</span>-Zapi</h1>
             </div>
 
             <div className="sidebar-menu">
